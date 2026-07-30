@@ -8,7 +8,16 @@ from openai import OpenAI
 from sklearn.linear_model import LogisticRegression
 
 choices = ["A", "B", "C", "D"]
-OPENAI_CLIENT = OpenAI()
+# Modified by Codex Factory: defer client construction so importing local-only
+# routers does not require credentials or initialize network-capable state.
+_OPENAI_CLIENT = None
+
+
+def get_openai_client():
+    global _OPENAI_CLIENT
+    if _OPENAI_CLIENT is None:
+        _OPENAI_CLIENT = OpenAI()
+    return _OPENAI_CLIENT
 
 
 def compute_tiers(model_ratings, num_tiers):

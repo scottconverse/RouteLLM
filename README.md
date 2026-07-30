@@ -1,5 +1,12 @@
 # RouteLLM
 
+> **Codex Factory fork branch:** The `codex-factory-integration` branch adds a
+> reusable binary task-difficulty router and acceptance-evidence helpers for
+> [Codex Factory](https://github.com/scottconverse/codex-factory). It does not
+> ship a Factory-trained checkpoint or treat the upstream Chatbot Arena
+> checkpoints as validated coding-role classifiers. See
+> [`docs/codex-factory-integration.md`](docs/codex-factory-integration.md).
+
 RouteLLM is a framework for serving and evaluating LLM routers.
 
 [ [Blog](http://lmsys.org/blog/2024-07-01-routellm/) ] [ [Paper](https://arxiv.org/abs/2406.18665) ]
