@@ -15,6 +15,8 @@ from routellm.routers.causal_llm.llm_utils import (
 )
 from routellm.routers.causal_llm.model import CausalLLMClassifier
 from routellm.routers.matrix_factorization.model import MODEL_IDS, MFModel
+# Modified by Codex Factory: use RouteLLM's lazy OpenAI client accessor so
+# importing local-only routers does not initialize network-capable client state.
 from routellm.routers.similarity_weighted.utils import (
     compute_elo_mle_with_tie,
     compute_tiers,
